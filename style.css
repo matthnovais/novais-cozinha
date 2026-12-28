@@ -312,11 +312,11 @@ h3 { font-size: 1.3rem; }
   }
 
   .brand-ano-novo img {
-    height: 72px;
+    height: 140px;
   }
 
   .topbar.scrolled .brand-ano-novo img {
-    height: 58px;
+    height: 110px;
   }
 
   .selo-ano {
@@ -348,14 +348,6 @@ h3 { font-size: 1.3rem; }
 
   .brand-ano-novo {
     gap: 6px;
-  }
-
-  .brand-ano-novo img {
-    height: 56px;
-  }
-
-  .topbar.scrolled .brand-ano-novo img {
-    height: 48px;
   }
 
   .selo-ano {
