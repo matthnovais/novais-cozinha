@@ -68,4 +68,3 @@ track.addEventListener('mouseleave', restart);
 
 render();
 restart();
-
